@@ -20,9 +20,3 @@ The supplied scripts require Python, PyTorch, Transformers and the packages list
 Training data, cached text embeddings, tokenizer vocabulary, pretrained model files, VQ-VAE checkpoints and molecular-refinement checkpoints are **not included**. Configure their paths before using the scripts, including placeholder paths such as `/.../`.
 
 For Phase I, the root dataset loader expects a CSV and cached textual representations. The code uses 978-dimensional gene-expression vectors and molecular token sequences padded or truncated to length 256. Check the loader and preprocessing file names when supplying local assets.
-
-## Release scope
-
-This repository publishes the available research source files. Historical training logs and experimental checkpoints are not included, and the exact correspondence between this organized source snapshot and the reported experimental runs has not been independently established. The entry points have not been validated end to end as a self-contained reproduction package.
-
-W&B credentials are not distributed. Configure authentication outside the source files if using online experiment tracking.
